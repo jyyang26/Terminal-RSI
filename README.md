@@ -54,7 +54,7 @@ Performance of the five retained checkpoints marked in Figure 1, using the check
 
 ## 🗂️ Repository Structure
 
-Terminal-RSI is built on [slime](https://github.com/THUDM/slime) (Megatron training + SGLang rollout over Ray). The agentic RL integration is a plugin layer, so slime core stays close to upstream.
+Terminal-RSI builds on [slime](https://github.com/THUDM/slime) (Megatron training + SGLang rollout over Ray). The agentic RL integration is a plugin layer, so slime core stays close to upstream.
 
 ```text
 Terminal-RSI/
